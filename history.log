@@ -1,0 +1,150 @@
+    1  y
+    2  pwd
+    3  R vesion
+    4  
+    5  git --version
+    6  R --version
+    7  conda --version
+    8  sudo apt update
+    9  sudo apt install r-base
+   10  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+   11  bash Miniconda3-latest-Linux-x86_64.sh
+   12  git --version
+   13  R --version
+   14  conda --version
+   15  ls -la ~/ | grep conda
+   16  ~/miniconda3/bin/conda init
+   17  conda --version
+   18  which R
+   19  R
+   20  wget https://rstudio.org/download/latest/stable/server/bionic/rstudio-server-latest-amd64.deb
+   21  sudo gdebi rstudio-server-latest-amd64.deb
+   22  # 进入 WSL
+   23  wsl
+   24  # 更新系统
+   25  sudo apt-get update
+   26  sudo apt-get upgrade -y
+   27  # 安装 R 和常用依赖
+   28  sudo apt install -y r-base r-base-core r-recommended r-base-dev gdebi-core build-essential libcurl4-gnutls-dev libxml2-dev libssl-dev
+   29  # 安装 RStudio Server
+   30  wget https://rstudio.org/download/latest/stable/server/bionic/rstudio-server-latest-amd64.deb
+   31  sudo gdebi rstudio-server-latest-amd64.deb
+   32  # 启动
+   33  sudo rstudio-server start
+   34  cat /etc/os-release
+   35  sudo apt update
+   36  sudo apt install -y r-base r-base-dev gdebi-core build-essential libcurl4-gnutls-dev libxml2-dev libssl-dev wget
+   37  wget -O rstudio-server.deb https://rstudio.org/download/latest/stable/server/jammy/rstudio-server-latest-amd64.deb
+   38  ls -lh rstudio-server.deb
+   39  sudo apt install -y ./rstudio-server.deb
+   40  sudo rstudio-server start
+   41  which rstudio-server
+   42  rstudio-server version
+   43  mkdir linux_basic_practice
+   44  cd linux_basic_practice
+   45  pwd
+   46  ls
+   47  ls -l
+   48  ls -a
+   49  mkdir chapter1
+   50  ls
+   51  cd chapter1
+   52  pwd
+   53  touch notes.txt
+   54  ls
+   55  cp notes.txt notes_copy.txt
+   56  ls
+   57  mv notes_copy.txt report.txt
+   58  ls
+   59  mkdir backup
+   60  mv report.txt backup/
+   61  ls
+   62  ls backup
+   63  cd ..
+   64  pwd
+   65  cd chapter1
+   66  rm notes.txt
+   67  ls
+   68  rm backup/report.txt
+   69  ls backup
+   70  rm -r backup
+   71  mkdir -p path_practice/study/chapter1
+   72  mkdir -p path_practice/study/chapter2
+   73  cd path_practice
+   74  pwd
+   75  mkdir -p path_practice/study/chapter1
+   76  mkdir -p path_practice/study/chapter2
+   77  cd path_practice
+   78  pwd
+   79  cd ~/linux_basic_practice/chapter1/path_practice/path_practice/study/chapter1
+   80  cd ..
+   81  cd
+   82  cd ..
+   83  cd ~/linux_basic_practice/chapter1/path_practice/path_practice/study/chapter1
+   84  cd ~/linux_basic_practice/chapter1/path_practice/path_practice
+   85  cd study/chapter1
+   86  cd ..
+   87  cd chapter2
+   88  pwd
+   89  history | tail -n 1000 > day1_linux_history.txt
+   90  history
+   91  pwd
+   92  mkdir file_view_practice
+   93  cd file_view_practice
+   94  seq 1 20 > test.txt
+   95  cat test.txt
+   96  head test.txt
+   97  head -n 5 test.txt
+   98  tail test.txt
+   99  tail -n 5 test.txt
+  100  less test.txt
+  101  mkdir text_process_practice
+  102  cd text_process_practice
+  103  cat > students.txt
+  104  cat students.txt
+  105  grep Tom students.txt
+  106  sort students.txt
+  107  sort names.txt
+  108  cat > scores.csv
+  109  cut -d "," -f 1 scores.csv
+  110  cut -d "," -f 3 scores.csv
+  111  awk '{print $1}' students.txt
+  112  awk '{print $1, $3}' students.txt
+  113  awk '$2 > 18' students.txt
+  114  grep Math students.txt
+  115  awk '{print $1}' students.txt | sort | uniq
+  116  awk '{print $1}' students.txt | sort | uniq -c
+  117  awk '$2 > 18 {print $1}' students.txt
+  118  nohup sleep 300 &
+  119  ls
+  120  cat nohup.out
+  121  tmux new -s test
+  122  sleep 300
+  123  pwd
+  124  nohup sleep 120 > sleep.log 2>&1 &
+  125  cat sleep.log
+  126  ps -ef | grep sleep
+  127  tmux new -s mytest
+  128  tmux ls
+  129  tmux attach -t work
+  130  tmux attach -t mytest
+  131  screen
+  132  sleep 120
+  133  mkdir git_practice
+  134  cd git_practice
+  135  echo "Git study day1" > notes.txt
+  136  cat notes.txt
+  137  git status
+  138  git add notes.txt
+  139  git init
+  140  git status
+  141  git add notes.txt
+  142  git status
+  143  git config --global user.name"Gpy"
+  144  git config --global user.email "17831102050@163.com"
+  145  git commit -m "add notes.txt"
+  146  git config --global user.name "Yuan"
+  147  git config --global user.email "17831102050@163.com"
+  148  git config --global --list
+  149  git commit -m "add notes"
+  150  history > history.log
